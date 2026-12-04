@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oxyra Gases</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const mobileMenu = document.querySelector(".mobile-menu");
+    const navigation = document.querySelector(".navigation");
+
+    if (!mobileMenu || !navigation) return;
+
+    // Close menu when clicking any navigation link
+    navigation.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            // Don't close if it's just "#"
+            if (this.getAttribute("href") === "#") return;
+
+            // Close all open submenus
+            navigation.querySelectorAll(".nav-dropdown[open]").forEach(function (dropdown) {
+                dropdown.removeAttribute("open");
+            });
+
+            // Close the main mobile menu
+            mobileMenu.removeAttribute("open");
+
+        });
+
+    });
+
+    // Close submenu when selecting an item inside it
+    navigation.querySelectorAll(".mega-column a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            const dropdown = this.closest(".nav-dropdown");
+
+            if (dropdown) {
+                dropdown.removeAttribute("open");
+            }
+
+            mobileMenu.removeAttribute("open");
+
+        });
+
+    });
+
+});
+</script>
+<body>
+
+
+
+
+
+
+    <header class="site-header">
+
+    <div class="navbar">
+
+        <!-- Logo -->
+      <img src="assets/main_logo.jpeg" alt="main logo" class="logo-icon">
+
+
+
+
+        <!-- Mobile Menu -->
+        <details class="mobile-menu">
+
+            <summary class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </summary>
+
+
+            <!-- Navigation -->
+            <nav class="navigation">
+
+                <a href="main.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="about.html" class="nav-link">
+                    About Us
+                </a>
+
+
+                <!-- Gases -->
+                <details class="nav-dropdown">
+
+                    <summary class="nav-link">
+                        Gases
+                        <span class="arrow">⌄</span>
+                    </summary>
+
+                    <div class="mega-menu">
+
+                        <div class="mega-column">
+
+                            <a href="industries.html">Industrial Gases</a>
+                            <a href="medical.html">Medical Gases</a>
+                            <a href="speciality-gases.html">Specialty Gases</a>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+                <!-- Industries -->
+                <details class="nav-dropdown">
+
+                    <summary class="nav-link active">
+                        Industries
+                        <span class="arrow">⌄</span>
+                    </summary>
+
+                    <div class="mega-menu industries-menu">
+
+                        <div class="mega-column">
+
+                            <a href="health-care.html">Healthcare</a>
+                            <a href="welding.html">Welding &amp; Cutting</a>
+                            <a href="food.html">Food</a>
+                            <a href="chemicals.html">Chemicals</a>
+                            <a href="automotive.html">Automotive</a>
+                            <a href="pharmaceuticals.html">Pharmaceuticals</a>
+                            <a href="labs.html">Labs &amp; Research</a>
+                            <a href="metal.html">Metals Production</a>
+                            <a href="lng.html">LNG</a>
+                            <a href="beverahe.html">Beverages</a>
+                            <a href="biotechnology.html">Biotechnology</a>
+
+                        </div>
+
+                    </div>
+
+                </details>
+
+
+                <a href="contact.html" class="nav-link">
+                    Contact
+                </a>
+
+
+                <!-- Quote -->
+                <a href="request.html" class="quote-button">
+                    Request a Quote
+                    <span>→</span>
+                </a>
+
+            </nav>
+
+        </details>
+
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-navigation">
+
+            <a href="main.html" class="nav-link">
+                Home
+            </a>
+
+            <a href="about.html" class="nav-link">
+                About Us
+            </a>
+
+
+            <div class="desktop-dropdown">
+
+                <a href="gases.html" class="nav-link">
+                    Gases
+                    <span class="arrow">⌄</span>
+                </a>
+
+
+                <div class="desktop-mega-menu">
+
+                    <div class="mega-column">
+
+                        <a href="industries.html">Industrial Gases</a>
+                        <a href="medical.html">Medical Gases</a>
+                        <a href="speciality-gases.html">Specialty Gases</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="desktop-dropdown">
+
+                <a href="industries-we.html" class="nav-link active">
+                    Industries
+                    <span class="arrow">⌄</span>
+                </a>
+
+
+                <div class="desktop-mega-menu industries-menu">
+
+                   <div class="mega-column">
+
+                        <a href="health-care.html">Healthcare</a>
+                        <a href="welding.html">Welding &amp; Cutting</a>
+                        <a href="food.html">Food</a>
+                        <a href="chemicals.html">Chemicals</a>
+                        <a href="automotive.html">Automotive</a>
+                        <a href="pharmaceuticals.html">Pharmaceuticals</a>
+                        <a href="labs.html">Labs &amp; Research</a>
+                        <a href="metal.html">Metals Production</a>
+                        <a href="lng.html">LNG</a>
+                        <a href="beverahe.html">Beverages</a>
+                        <a href="biotechnology.html">Biotechnology</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <a href="contact.html" class="nav-link">
+                Contact
+            </a>
+
+
+            <a href="request.html" class="quote-button">
+                Request a Quote
+                <span>→</span>
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<section class="healthcare-section" id="healthcare-section">
+
+    <div class="healthcare-banner" id="metals">
+
+        <div class="healthcare-banner-content">
+            <h1>Gases in Metals Production</h1>
+
+            <p>
+                Reliable Gas Supply for Better<br>
+                Patient Care
+            </p>
+        </div>
+        <!-- <div class="healthcare-banner-image"></div> -->
+
+    </div>
+
+    <div class="healthcare-content">
+
+        <!-- LEFT SIDEBAR -->
+        <!-- <aside class="healthcare-sidebar">
+
+            <a href="#healthcare-overview" class="healthcare-tab active">
+                <span>Overview</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+            <a href="#usage-section" class="healthcare-tab">
+                <span>Usage Areas</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+            <a href="#medical-gases" class="healthcare-tab">
+                <span>Oxygen</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+            <a href="#nitrous-oxide" class="healthcare-tab">
+                <span>Nitrous Oxide</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+            <a href="#nitrogen" class="healthcare-tab">
+                <span>Nitrogen</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+            <a href="#carbon-di-oxide" class="healthcare-tab">
+                <span>Carbon Dioxide</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+            <a href="#medical-air" class="healthcare-tab">
+                <span>Medical Air</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+            <a href="#sp-gas" class="healthcare-tab">
+                <span>Speciality Gas Mixtures</span>
+                <span class="tab-arrow">➜</span>
+            </a>
+
+        </aside> -->
+
+
+        <!-- RIGHT CONTENT -->
+        <div class="healthcare-main">
+
+            <!-- OVERVIEW -->
+            <div class="healthcare-overview" id="healthcare-overview">
+
+                <div class="overview-text">
+
+                    <h2>Overview</h2>
+
+                    <p>
+                        Oxyra Gases supplies high-quality medical gases to
+                        hospitals, clinics and healthcare facilities, ensuring
+                        safe, reliable and uninterrupted supply for better
+                        patient care.
+                    </p>
+
+                </div>
+
+                <div class="overview-image">
+                    <img
+                        src="assets/metal-gas.jpeg"
+                        alt="Healthcare"
+                    >
+                </div>
+
+            </div>
+
+
+            <!-- USAGE AREAS -->
+            <div class="usage-section" id="usage-section">
+
+                <h2>Usage Areas</h2>
+
+                <div class="usage-grid">
+
+                    <div class="usage-card">
+
+                        <div class="usage-icon">
+                            <i class="fa-solid fa-hospital"></i>
+                        </div>
+
+                        <h4>Hospitals</h4>
+
+                    </div>
+
+
+                    <div class="usage-card">
+
+                        <div class="usage-icon">
+                            <i class="fa-solid fa-bed-pulse"></i>
+                        </div>
+
+                        <h4>ICUs</h4>
+
+                    </div>
+
+
+                    <div class="usage-card">
+
+                        <div class="usage-icon">
+                            <i class="fa-solid fa-kit-medical"></i>
+                        </div>
+
+                        <h4>Operating<br>Theatres</h4>
+
+                    </div>
+
+
+                    <div class="usage-card">
+
+                        <div class="usage-icon">
+                            <i class="fa-solid fa-truck-medical"></i>
+                        </div>
+
+                        <h4>Emergency<br>Care</h4>
+
+                    </div>
+
+
+                    <div class="usage-card">
+
+                        <div class="usage-icon">
+                            <i class="fa-solid fa-user-doctor"></i>
+                        </div>
+
+                        <h4>Diagnostic<br>Centre</h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- =========================
+         TYPES OF MEDICAL GASES
+    ========================== -->
+    <div class="medical-gases-section" id="medical-gases">
+
+        <div class="section-heading medical-heading">
+            <span class="section-label">OUR PRODUCTS</span>
+
+            <h2>Types of Medical Gases and Their Uses</h2>
+
+            <p>
+                We provide a comprehensive range of medical gases
+                designed for healthcare, surgical, diagnostic and
+                laboratory applications.
+            </p>
+        </div>
+
+
+        <div class="medical-gases-grid">
+
+            <!-- OXYGEN -->
+            <article class="gas-card" id="oxygen">
+
+                <div class="gas-card-top">
+                    <div class="gas-icon">
+                        <i class="fa-solid fa-lungs"></i>
+                    </div>
+
+                    <div>
+                        <h3>Oxygen <span>(O₂)</span></h3>
+                    </div>
+                </div>
+
+                <p class="gas-description">
+                    Oxygen is the most essential medical gas used to
+                    support breathing and life.
+                </p>
+
+                <h5>Applications:</h5>
+
+                <ul>
+                    <li>Respiratory and oxygen therapy</li>
+                    <li>ICU and ventilator support</li>
+                    <li>Emergency and critical care</li>
+                    <li>Anesthesia support</li>
+                    <li>Home healthcare oxygen supply</li>
+                </ul>
+
+            </article>
+
+
+            <!-- NITROUS OXIDE -->
+            <article class="gas-card" id="nitrous-oxide">
+
+                <div class="gas-card-top">
+                    <div class="gas-icon">
+                        <i class="fa-solid fa-face-smile"></i>
+                    </div>
+
+                    <div>
+                        <h3>Nitrous Oxide <span>(N₂O)</span></h3>
+                    </div>
+                </div>
+
+                <p class="gas-description">
+                    Nitrous Oxide is commonly used for pain relief
+                    and anesthesia.
+                </p>
+
+                <h5>Applications:</h5>
+
+                <ul>
+                    <li>General and minor surgical anesthesia</li>
+                    <li>Pain management procedures</li>
+                    <li>Dental treatments</li>
+                    <li>Day-care and outpatient surgeries</li>
+                </ul>
+
+            </article>
+
+
+            <!-- NITROGEN -->
+            <article class="gas-card" id="nitrogen">
+
+                <div class="gas-card-top">
+                    <div class="gas-icon">
+                        <i class="fa-solid fa-flask"></i>
+                    </div>
+
+                    <div>
+                        <h3>Nitrogen <span>(N₂)</span></h3>
+                    </div>
+                </div>
+
+                <p class="gas-description">
+                    Nitrogen is an inert gas used to maintain
+                    contamination-free environments.
+                </p>
+
+                <h5>Applications:</h5>
+
+                <ul>
+                    <li>Cryopreservation of blood and biological samples</li>
+                    <li>Pharmaceutical and vaccine storage</li>
+                    <li>Laboratory research</li>
+                    <li>Preventing oxidation and contamination</li>
+                </ul>
+
+            </article>
+
+
+            <!-- CARBON DIOXIDE -->
+            <article class="gas-card" id="carbon-di-oxide">
+
+                <div class="gas-card-top">
+                    <div class="gas-icon">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+
+                    <div>
+                        <h3>Carbon Dioxide <span>(CO₂)</span></h3>
+                    </div>
+                </div>
+
+                <p class="gas-description">
+                    Carbon Dioxide is widely used in medical procedures
+                    and laboratories.
+                </p>
+
+                <h5>Applications:</h5>
+
+                <ul>
+                    <li>Laparoscopic and minimally invasive surgeries</li>
+                    <li>Respiratory stimulation</li>
+                    <li>Medical equipment calibration</li>
+                    <li>Laboratory analysis and research</li>
+                </ul>
+
+            </article>
+
+
+            <!-- MEDICAL AIR -->
+            <article class="gas-card" id="medical-air">
+
+                <div class="gas-card-top">
+                    <div class="gas-icon">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+
+                    <div>
+                        <h3>Medical Air</h3>
+                    </div>
+                </div>
+
+                <p class="gas-description">
+                    Medical air is clean, dry, and free from oil
+                    and moisture.
+                </p>
+
+                <h5>Applications:</h5>
+
+                <ul>
+                    <li>Ventilator and respiratory support</li>
+                    <li>Nebulization therapy</li>
+                    <li>Operation theatres</li>
+                    <li>Patient recovery and ICU areas</li>
+                </ul>
+
+            </article>
+
+
+            <!-- SPECIALTY GAS -->
+            <article class="gas-card" id="sp-gas">
+
+                <div class="gas-card-top">
+                    <div class="gas-icon">
+                        <i class="fa-solid fa-vials"></i>
+                    </div>
+
+                    <div>
+                        <h3>Specialty Gas Mixtures</h3>
+                    </div>
+                </div>
+
+                <p class="gas-description">
+                    Specialty gas mixtures are precisely blended
+                    for specific medical applications.
+                </p>
+
+                <h5>Applications:</h5>
+
+                <ul>
+                    <li>Pulmonary function testing</li>
+                    <li>Diagnostic equipment calibration</li>
+                    <li>Advanced medical research</li>
+                    <li>Laboratory and analytical instruments</li>
+                </ul>
+
+            </article>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         RELIABLE SOLUTIONS
+    ========================== -->
+    <div class="reliable-medical-section">
+
+        <div class="reliable-content">
+
+            <div class="reliable-icon">
+                <i class="fa-solid fa-shield-heart"></i>
+            </div>
+
+            <div class="reliable-text">
+
+                <span class="section-label">WHY OXYRA GASES</span>
+
+                <h2>Reliable Medical Gas Solutions</h2>
+
+                <p>
+                    We provide high-quality medical and industrial gases
+                    designed to meet the demanding needs of the healthcare
+                    industry. Our solutions ensure continuous supply,
+                    safety, and compliance, helping healthcare providers
+                    deliver effective and reliable patient care.
+                </p>
+
+            </div>
+
+            <a href="request.html" class="medical-quote-button">
+                Request a Quote
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="site-footer">
+
+    <!-- Decorative background -->
+    <div class="footer-shape footer-shape-1"></div>
+    <div class="footer-shape footer-shape-2"></div>
+
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+
+           <a href="main.html" class="footer-logo">
+                <img src="assets/footer-icon1.png" alt="Oxyra Gases">
+            </a>
+
+
+            <h3>Pure Gases. Safer Tomorrow.</h3>
+
+            <p>
+                Oxyra Gases delivers high-purity industrial,
+                medical and specialty gases with a focus on
+                safety, reliability and a cleaner, healthier future.
+            </p>
+
+            <!-- <div class="social-links">
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div> -->
+
+        </div>
+
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <span class="footer-line"></span>
+
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gases.html">Our Gases</a></li>
+                <li><a href="industries.html">Industries</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- Our Gases -->
+        <div class="footer-column">
+
+            <h3>Our Gases</h3>
+
+            <span class="footer-line"></span>
+
+            <ul>
+                <li><a href="industries.html">Industrial Gases</a></li>
+                <li><a href="medical.html">Medical Gases</a></li>
+                <li><a href="speciality-gases.html">Specialty Gases</a></li>
+                
+            </ul>
+
+        </div>
+
+
+        <!-- Support -->
+        <div class="footer-column">
+
+            <h3>Support</h3>
+
+            <span class="footer-line"></span>
+
+            <ul>
+                <li><a href="request.html">Request a Quote</a></li>
+            </ul>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Get in Touch</h3>
+
+            <span class="footer-line"></span>
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <p>
+                    No. 4/825, 6th Street, Bharathiyar Nagar Main Road, Neelankarai,<br>
+                    Chennai, 600041
+                </p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <a href="tel:+918681844616">
+                    +91 8681844616 / 7338793699
+                </a>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <a href="mailto:sales@oxyragases.com">
+                    sales@oxyragases.com
+                </a>
+
+            </div>
+
+
+
+            <!-- Newsletter -->
+
+            <!-- <div class="newsletter">
+
+                <div class="newsletter-divider"></div>
+
+                <h3>Newsletter</h3>
+
+                <span class="footer-line"></span>
+
+                <p>
+                    Subscribe to get the latest updates, insights
+                    and safety tips from Oxyra Gases.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <input
+                        type="email"
+                        placeholder="Your email address"
+                        aria-label="Your email address"
+                    >
+
+                    <button type="submit">
+                        <span>Subscribe</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div> -->
+
+        </div>
+
+    </div>
+
+
+    <!-- Bottom Footer -->
+
+    <div class="footer-bottom">
+
+        <div class="footer-bottom-inner">
+
+            <p>
+                © 2026 Oxyra Gases. All rights reserved.
+            </p>
+
+            <div class="footer-policies">
+
+                <p href="#">Privacy Policy</p>
+
+                <span>|</span>
+
+                <p href="#">Terms of Use</p>
+
+                <span>|</span>
+
+                <p href="#">Cookie Policy</p>
+
+                <span>|</span>
+
+                <p href="#">Sitemap</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+
+
+<script>
+/* Healthcare sidebar tabs */
+document.querySelectorAll(".healthcare-tab").forEach(function (tab) {
+
+    tab.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        /* Remove active from all tabs */
+        document.querySelectorAll(".healthcare-tab").forEach(function (item) {
+            item.classList.remove("active");
+        });
+
+        /* Add active to selected tab */
+        this.classList.add("active");
+
+        const targetId = this.getAttribute("href");
+        const target = document.querySelector(targetId);
+        const container = document.querySelector(".healthcare-main");
+
+        if (!target || !container) return;
+
+        const targetPosition =
+            target.offsetTop - container.offsetTop - 20;
+
+        container.scrollTo({
+            top: targetPosition,
+            behavior: "smooth"
+        });
+    });
+
+});
+
+
+/* Allow scrolling to continue to the main page
+   when healthcare content reaches top/bottom */
+const healthcareMain = document.querySelector(".healthcare-main");
+
+if (healthcareMain) {
+
+    healthcareMain.addEventListener("wheel", function (e) {
+
+        const atTop = healthcareMain.scrollTop <= 0;
+
+        const atBottom =
+            healthcareMain.scrollTop + healthcareMain.clientHeight >=
+            healthcareMain.scrollHeight - 1;
+
+        /*
+         * If scrolling DOWN at the bottom,
+         * allow the page/body to scroll.
+         */
+        if (atBottom && e.deltaY > 0) {
+            window.scrollBy({
+                top: e.deltaY,
+                behavior: "auto"
+            });
+        }
+
+        /*
+         * If scrolling UP at the top,
+         * allow the page/body to scroll.
+         */
+        else if (atTop && e.deltaY < 0) {
+            window.scrollBy({
+                top: e.deltaY,
+                behavior: "auto"
+            });
+        }
+    }, { passive: true });
+}
+
+
+/* Overview selected by default */
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = document.querySelectorAll(".healthcare-tab");
+
+    tabs.forEach(function (tab) {
+        tab.classList.remove("active");
+    });
+
+    const overviewTab =
+        document.querySelector('.healthcare-tab[href="#healthcare-overview"]');
+
+    if (overviewTab) {
+        overviewTab.classList.add("active");
+    }
+
+});
+</script>
+
+
+</body>
+</html>
+
+
+
+
+
+
