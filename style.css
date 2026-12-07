@@ -112,8 +112,8 @@
 
     color: #ffffff;
 
-    font-size: 58px;
-    font-weight: 700;
+    font-size: 40px;
+    font-weight: 500;
 
     line-height: 1.05;
     letter-spacing: -1px;
@@ -983,7 +983,7 @@ body:has(#quote-section:target) .nav-link.active::after {
 
     color: #173b5f;
 
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 600;
 
     transition: .2s ease;
@@ -3619,7 +3619,7 @@ body:has(#healthcare-section:target) .healthcare-section {
     .mega-column a {
         padding: 13px 25px;
 
-        font-size: 14px;
+        font-size: 15px;
     }
 
 }
